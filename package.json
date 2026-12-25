@@ -1,0 +1,45 @@
+{
+  "name": "postscriptum-mc",
+  "version": "2.15.3",
+  "private": true,
+  "description": "PostScriptumMC 迫击炮瞄准计算器",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build --modern",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "@babel/polyfill": "^7.12.1",
+    "core-js": "^3.6.5",
+    "custom-event-polyfill": "^1.0.7",
+    "hack-font": "^3.3.0",
+    "leaflet": "^1.9.4",
+    "material-icons": "^1.13.14",
+    "performance-polyfill": "^0.0.3",
+    "raf": "^3.4.1",
+    "raven-js": "^3.27.2",
+    "semver": "^7.8.5",
+    "typeface-roboto": "^1.1.13",
+    "vue": "2.6.12",
+    "vue-router": "3.4.9",
+    "vuetify": "1.5.24",
+    "whatwg-fetch": "^3.6.20"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "~4.5.0",
+    "@vue/cli-plugin-eslint": "~4.5.0",
+    "@vue/cli-service": "~4.5.0",
+    "babel-eslint": "^10.1.0",
+    "eslint": "^6.7.2",
+    "eslint-plugin-vue": "^6.2.2",
+    "stylus": "^0.54.8",
+    "stylus-loader": "^3.0.2",
+    "vue-markdown-loader": "^2.5.0",
+    "vue-template-compiler": "2.6.12"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

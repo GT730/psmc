@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist_prev*/
+dist_before_fix/
+*.log
+*.bak
+*.bak_*
+*.bak-*
+.DS_Store
+.env
+.env.*

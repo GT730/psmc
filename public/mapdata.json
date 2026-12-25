@@ -1,0 +1,910 @@
+[
+    {
+        "name": "Arnhem",
+        "url": "/maps/arnhem/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            4000,
+            4000
+        ],
+        "photomap": {
+            "tile": "/photomaps/arnhemphoto/{z}_{x}_{y}.jpg"
+        },
+        "locations": [
+            [
+                "浮桥（仅S03）",
+                [
+                    846,
+                    1721
+                ]
+            ],
+            [
+                "浮桥（仅S03）",
+                [
+                    990,
+                    1627
+                ]
+            ],
+            [
+                "浮桥",
+                [
+                    1426,
+                    2274
+                ]
+            ],
+            [
+                "浮桥",
+                [
+                    1322,
+                    2396
+                ]
+            ],
+            [
+                "哨所",
+                [
+                    1093,
+                    2211
+                ]
+            ]
+        ]
+    },
+    {
+        "name": "Arnhem Range",
+        "url": "/maps/arnhem_range/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            2500,
+            2500
+        ]
+    },
+    {
+        "name": "Best",
+        "url": "/maps/best/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            2000,
+            2000
+        ],
+        "photomap": {
+            "tile": "/photomaps/bestphoto/{z}_{x}_{y}.jpg"
+        },
+        "locations": [
+            [
+                "浮桥",
+                [
+                    1135,
+                    1470
+                ]
+            ]
+        ]
+    },
+    {
+        "name": "Carentan",
+        "url": "/maps/carentan/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            2293,
+            2293
+        ],
+        "photomap": {
+            "tile": "/photomaps/carentanphoto/{z}_{x}_{y}.jpg"
+        }
+    },
+    {
+        "name": "Colmar",
+        "url": "/maps/colmar/{z}_{x}_{y}.jpg?v=20261003",
+        "locations": [
+            [
+                "浮桥",
+                [
+                    1151,
+                    3526
+                ]
+            ],
+            [
+                "",
+                [
+                    1115,
+                    3323
+                ]
+            ],
+            [
+                "浮桥",
+                [
+                    2113,
+                    3473
+                ]
+            ],
+            [
+                "",
+                [
+                    2081,
+                    3293
+                ]
+            ],
+            [
+                "浮桥",
+                [
+                    2843,
+                    3382
+                ]
+            ],
+            [
+                "",
+                [
+                    2846,
+                    3192
+                ]
+            ],
+            [
+                "仅步兵",
+                [
+                    268,
+                    3479
+                ]
+            ],
+            [
+                "",
+                [
+                    300,
+                    3330
+                ]
+            ],
+            [
+                "仅步兵",
+                [
+                    1883,
+                    3490
+                ]
+            ],
+            [
+                "",
+                [
+                    1895,
+                    3312
+                ]
+            ],
+            [
+                "仅步兵",
+                [
+                    3663,
+                    3234
+                ]
+            ],
+            [
+                "",
+                [
+                    3580,
+                    3070
+                ]
+            ]
+        ],
+        "extra": {
+            "minimap": [
+                [
+                    -2016,
+                    -2016
+                ],
+                [
+                    2016,
+                    2016
+                ]
+            ],
+            "lOrigin": [
+                -2016,
+                -2016
+            ]
+        },
+        "bounds": [
+            4032,
+            4032
+        ],
+        "photomap": {
+            "tile": "/photomaps/colmarphoto/{z}_{x}_{y}.jpg"
+        }
+    },
+    {
+        "name": "Colmar - Snow",
+        "url": "/maps/colmar_snow/{z}_{x}_{y}.jpg?v=20261003",
+        "extra": {
+            "minimap": [
+                [
+                    -2016,
+                    -2016
+                ],
+                [
+                    2016,
+                    2016
+                ]
+            ],
+            "lOrigin": [
+                -2016,
+                -2016
+            ]
+        },
+        "bounds": [
+            4032,
+            4032
+        ],
+        "photomap": {
+            "tile": "/photomaps/colmarphoto/{z}_{x}_{y}.jpg"
+        }
+    },
+    {
+        "name": "Dinant",
+        "url": "/maps/dinant/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            2295,
+            2295
+        ],
+        "photomap": {
+            "tile": "/photomaps/dinantphoto/{z}_{x}_{y}.jpg"
+        }
+    },
+    {
+        "name": "Doorwerth",
+        "url": "/maps/doorwerth/{z}_{x}_{y}.jpg?v=20261003",
+        "photomap": {
+            "tile": "/photomaps/doorwerthphoto/{z}_{x}_{y}.jpg"
+        },
+        "bounds": [
+            4036,
+            4036
+        ]
+    },
+    {
+        "name": "Driel",
+        "url": "/maps/driel/{z}_{x}_{y}.jpg?v=20261015",
+        "bounds": [
+            4916,
+            4895
+        ],
+        "photomap": {
+            "tile": "/photomaps/drielphoto/{z}_{x}_{y}.jpg"
+        },
+        "locations": [
+            [
+                "浮桥",
+                [
+                    979,
+                    4481
+                ]
+            ],
+            [
+                "浮桥",
+                [
+                    807,
+                    3360
+                ]
+            ],
+            [
+                "仅步兵",
+                [
+                    1083,
+                    4179
+                ]
+            ],
+            [
+                "仅步兵",
+                [
+                    940,
+                    3737
+                ]
+            ],
+            [
+                "双塔",
+                [
+                    1267,
+                    3856
+                ]
+            ],
+            [
+                "1号平台",
+                [
+                    1332,
+                    3832
+                ]
+            ],
+            [
+                "2号平台",
+                [
+                    1361,
+                    3821
+                ]
+            ]
+        ]
+    },
+    {
+        "name": "Foy",
+        "url": "/maps/foy/{z}_{x}_{y}.jpg?v=20261003",
+        "extra": {
+            "minimap": [
+                [
+                    -1600,
+                    -1600
+                ],
+                [
+                    1600,
+                    1600
+                ]
+            ],
+            "lOrigin": [
+                -1524,
+                -1524
+            ]
+        },
+        "bounds": [
+            3200,
+            3200
+        ],
+        "photomap": {
+            "tile": "/photomaps/foyphoto/{z}_{x}_{y}.jpg"
+        }
+    },
+    {
+        "name": "Grave",
+        "url": "/maps/grave/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            3060,
+            3060
+        ],
+        "photomap": {
+            "tile": "/photomaps/gravephoto/{z}_{x}_{y}.jpg"
+        },
+        "locations": [
+            [
+                "隐蔽前哨点",
+                [
+                    390,
+                    817
+                ]
+            ],
+            [
+                "仅步兵",
+                [
+                    723,
+                    1428
+                ]
+            ],
+            [
+                "",
+                [
+                    754,
+                    1379
+                ]
+            ],
+            [
+                "",
+                [
+                    819,
+                    1271
+                ]
+            ],
+            [
+                "浮桥",
+                [
+                    1030,
+                    1618
+                ]
+            ],
+            [
+                "",
+                [
+                    1062,
+                    1563
+                ]
+            ],
+            [
+                "",
+                [
+                    1134,
+                    1435
+                ]
+            ]
+        ]
+    },
+    {
+        "name": "Guadalcanal",
+        "url": "/maps/guadalcanal/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            4032,
+            4032
+        ]
+    },
+    {
+        "name": "Haguenau",
+        "url": "/maps/haguenau/{z}_{x}_{y}.jpg?v=20261003",
+        "extra": {
+            "minimap": [
+                [
+                    -1700,
+                    -1700
+                ],
+                [
+                    1700,
+                    1700
+                ]
+            ],
+            "lOrigin": [
+                2310,
+                -1493
+            ]
+        },
+        "bounds": [
+            3400,
+            3400
+        ],
+        "photomap": {
+            "tile": "/photomaps/haguenauphoto/{z}_{x}_{y}.jpg"
+        }
+    },
+    {
+        "name": "Hangar",
+        "url": "/maps/hangar/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            70,
+            70
+        ]
+    },
+    {
+        "name": "Heelsum",
+        "url": "/maps/heelsum/{z}_{x}_{y}.jpg?v=20261015",
+        "bounds": [
+            5610,
+            5610
+        ],
+        "photomap": {
+            "tile": "/photomaps/heelsumphoto/{z}_{x}_{y}.jpg"
+        }
+    },
+    {
+        "name": "Iwo Jima",
+        "url": "/maps/iwo_jima/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            4400,
+            4400
+        ]
+    },
+    {
+        "name": "Oosterbeek",
+        "url": "/maps/johanna_hoeve/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            4527,
+            4510
+        ]
+    },
+    {
+        "name": "Longues-sur-Mer",
+        "url": "/maps/longues-sur-mer/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            3682,
+            3683
+        ]
+    },
+    {
+        "name": "Maginot",
+        "url": "/maps/maginot/{z}_{x}_{y}.jpg?v=20261003",
+        "heightmap": {
+            "url": "/heightmaps/maginot.jpg",
+            "tile": "/heightmaps/maginot/{z}_{x}_{y}.jpg",
+            "scale": 0.15
+        },
+        "extra": {
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "levels": [
+                131,
+                155
+            ],
+            "hDim": [
+                1960,
+                1960
+            ],
+            "lOrigin": [
+                -898,
+                -859
+            ]
+        },
+        "bounds": [
+            1960,
+            1960
+        ],
+        "photomap": {
+            "tile": "/photomaps/maginotphoto/{z}_{x}_{y}.jpg"
+        }
+    },
+    {
+        "name": "Maleme",
+        "url": "/maps/maleme/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            4000,
+            4000
+        ]
+    },
+    {
+        "name": "Proving Ground",
+        "url": "/maps/proving_ground/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            1200,
+            1200
+        ]
+    },
+    {
+        "name": "Rethymno",
+        "url": "/maps/rethimno/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            4000,
+            4000
+        ]
+    },
+    {
+        "name": "St. Marie du Mont",
+        "url": "/maps/st_marie_du_mont/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            4050,
+            4050
+        ]
+    },
+    {
+        "name": "St. Mere Eglise",
+        "url": "/maps/st_mere_eglise/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            3300,
+            3300
+        ],
+        "photomap": {
+            "tile": "/photomaps/stmereeglisephoto/{z}_{x}_{y}.jpg"
+        }
+    },
+    {
+        "name": "Stonne",
+        "url": "/maps/stonne/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            3300,
+            3300
+        ],
+        "photomap": {
+            "tile": "/photomaps/stonnephoto/{z}_{x}_{y}.jpg"
+        }
+    },
+    {
+        "name": "Utah",
+        "url": "/maps/utah_beach/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            3000,
+            3000
+        ],
+        "photomap": {
+            "tile": "/photomaps/utahphoto/{z}_{x}_{y}.jpg"
+        },
+        "locations": [
+            [
+                "1",
+                [
+                    1167,
+                    2088
+                ]
+            ],
+            [
+                "2",
+                [
+                    1222,
+                    2087
+                ]
+            ],
+            [
+                "3",
+                [
+                    1284,
+                    2078
+                ]
+            ],
+            [
+                "4",
+                [
+                    1382,
+                    2095
+                ]
+            ],
+            [
+                "5",
+                [
+                    1432,
+                    2102
+                ]
+            ],
+            [
+                "6",
+                [
+                    1477,
+                    2126
+                ]
+            ],
+            [
+                "7",
+                [
+                    1708,
+                    2196
+                ]
+            ],
+            [
+                "8",
+                [
+                    1778,
+                    2229
+                ]
+            ],
+            [
+                "9",
+                [
+                    1818,
+                    2224
+                ]
+            ],
+            [
+                "A",
+                [
+                    2020,
+                    2263
+                ]
+            ],
+            [
+                "B",
+                [
+                    2056,
+                    2270
+                ]
+            ],
+            [
+                "C",
+                [
+                    2106,
+                    2269
+                ]
+            ],
+            [
+                "D",
+                [
+                    2282,
+                    2280
+                ]
+            ],
+            [
+                "E",
+                [
+                    2312,
+                    2294
+                ]
+            ],
+            [
+                "F",
+                [
+                    2323,
+                    2297
+                ]
+            ],
+            [
+                "G",
+                [
+                    2547,
+                    2321
+                ]
+            ],
+            [
+                "H",
+                [
+                    2603,
+                    2333
+                ]
+            ],
+            [
+                "I",
+                [
+                    2637,
+                    2328
+                ]
+            ]
+        ]
+    },
+    {
+        "name": "Veghel",
+        "url": "/maps/veghel/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            3059,
+            3059
+        ],
+        "photomap": {
+            "tile": "/photomaps/veghelphoto/{z}_{x}_{y}.jpg"
+        },
+        "locations": [
+            [
+                "路口",
+                [
+                    1564,
+                    612
+                ]
+            ],
+            [
+                "路口",
+                [
+                    2076,
+                    1182
+                ]
+            ],
+            [
+                "路口",
+                [
+                    2377,
+                    1509
+                ]
+            ]
+        ]
+    },
+    {
+        "name": "Velmolen",
+        "url": "/maps/wolfheze/{z}_{x}_{y}.jpg?v=20261003",
+        "bounds": [
+            2200,
+            2200
+        ]
+    },
+    {
+        "name": "Modded - Ardennes",
+        "url": "/maps/ardennes/{z}_{x}_{y}.jpg",
+        "bounds": [
+            1134,
+            1134
+        ]
+    },
+    {
+        "name": "Modded - Bénouville",
+        "url": "/maps/benouville/{z}_{x}_{y}.jpg",
+        "bounds": [
+            1950,
+            1950
+        ]
+    },
+    {
+        "name": "Modded - Berezina Crossing",
+        "url": "/maps/berezina/{z}_{x}_{y}.jpg",
+        "bounds": [
+            4030,
+            4030
+        ]
+    },
+    {
+        "name": "Modded - Bluecoat",
+        "url": "/maps/bluecoat/{z}_{x}_{y}.jpg",
+        "bounds": [
+            2044,
+            2040
+        ]
+    },
+    {
+        "name": "Modded - Brest",
+        "url": "/maps/brest/{z}_{x}_{y}.jpg",
+        "bounds": [
+            5608,
+            5608
+        ]
+    },
+    {
+        "name": "Modded - Cagny",
+        "url": "/maps/cagny/{z}_{x}_{y}.jpg",
+        "bounds": [
+            3552,
+            3552
+        ]
+    },
+    {
+        "name": "Modded - Creully",
+        "url": "/maps/creully/{z}_{x}_{y}.jpg",
+        "bounds": [
+            5333,
+            5333
+        ]
+    },
+    {
+        "name": "Modded - Etreham",
+        "url": "/maps/etreham/{z}_{x}_{y}.jpg",
+        "bounds": [
+            2550,
+            2550
+        ]
+    },
+    {
+        "name": "Modded - Houlgate",
+        "url": "/maps/houlgate/{z}_{x}_{y}.jpg",
+        "bounds": [
+            2000,
+            2000
+        ]
+    },
+    {
+        "name": "Modded - Longues-sur-Mer",
+        "url": "/maps/longues/{z}_{x}_{y}.jpg",
+        "bounds": [
+            2787,
+            2787
+        ]
+    },
+    {
+        "name": "Modded - Mednoye",
+        "url": "/maps/mednoye/{z}_{x}_{y}.jpg?2",
+        "bounds": [
+            4033,
+            4033
+        ]
+    },
+    {
+        "name": "Modded - Merville",
+        "url": "/maps/merville/{z}_{x}_{y}.jpg",
+        "bounds": [
+            2787,
+            2778
+        ]
+    },
+    {
+        "name": "Modded - Orel Outskirts",
+        "url": "/maps/orel/{z}_{x}_{y}.jpg?3",
+        "bounds": [
+            1513,
+            1513
+        ]
+    },
+    {
+        "name": "Modded - Overloon",
+        "url": "/maps/overloon/{z}_{x}_{y}.jpg",
+        "bounds": [
+            4100,
+            4100
+        ]
+    },
+    {
+        "name": "Modded - Ramelle",
+        "url": "/maps/ramelle/{z}_{x}_{y}.jpg",
+        "bounds": [
+            1008,
+            1007
+        ]
+    },
+    {
+        "name": "Modded - Redland Range",
+        "url": "/maps/redland/{z}_{x}_{y}.jpg",
+        "bounds": [
+            3072,
+            3072
+        ]
+    },
+    {
+        "name": "Modded - Saint-Lo",
+        "url": "/maps/saintlo/{z}_{x}_{y}.jpg",
+        "bounds": [
+            3150,
+            3150
+        ]
+    },
+    {
+        "name": "Modded - Siegfriedline",
+        "url": "/maps/siegfriedline/{z}_{x}_{y}.jpg",
+        "bounds": [
+            2000,
+            2000
+        ]
+    },
+    {
+        "name": "Modded - Simonskall",
+        "url": "/maps/simonskall/{z}_{x}_{y}.jpg",
+        "bounds": [
+            3000,
+            3000
+        ]
+    },
+    {
+        "name": "Modded - Villers Bocage",
+        "url": "/maps/villers/{z}_{x}_{y}.jpg",
+        "bounds": [
+            2015,
+            2015
+        ]
+    }
+]
