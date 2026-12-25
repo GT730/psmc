@@ -4,6 +4,8 @@
 
 在线访问：<https://psmc.gt730.top>
 
+安卓离线版：<https://github.com/GT730/psmcapk>
+
 ## 功能
 
 - Squad 44 迫击炮瞄准计算、射表插值
