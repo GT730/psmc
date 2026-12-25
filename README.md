@@ -4,7 +4,7 @@
 
 在线访问：<https://psmc.gt730.top>
 
-安卓离线版：<https://github.com/GT730/psmcapk>
+安卓离线版：[PSMCApk](<https://github.com/GT730/psmcapk>)
 
 ## 功能
 
